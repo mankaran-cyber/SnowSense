@@ -128,10 +128,6 @@ void loop() {
     lcd.setCursor(0, 1);
     lcd.print("Temp: Error     ");
   }
-
-
-
-
   Serial.println("--------------------");
 
   delay(500);
