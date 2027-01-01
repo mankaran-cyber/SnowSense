@@ -64,7 +64,7 @@ the depth.
 
 We also encountered an unexpected temperature reading of -30°C
 during indoor testing, which we investigated using the Serial
-Monitor. The temperature readings still need to be verified.
+Monitor. 
 
 ## Contributors
 
